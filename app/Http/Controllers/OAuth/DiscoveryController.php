@@ -24,7 +24,7 @@ class DiscoveryController extends Controller
             'grant_types_supported' => ['authorization_code', 'refresh_token', 'client_credentials'],
             'subject_types_supported' => ['public'],
             'id_token_signing_alg_values_supported' => ['RS256'],
-            'token_endpoint_auth_methods_supported' => ['client_secret_post', 'client_secret_basic'],
+            'token_endpoint_auth_methods_supported' => ['client_secret_post', 'client_secret_basic', 'none'],
             'code_challenge_methods_supported' => ['S256'],
             'scopes_supported' => array_keys((array) config('openid.passport.tokens_can')),
             'claims_supported' => [

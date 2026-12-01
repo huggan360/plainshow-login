@@ -15,7 +15,9 @@ resets and device approval for the Cloud phone and desktop apps.
   gets nothing). Keep these in step with core.
 - `app/Support/AccountLifecycle.php`: Linux account passwords through the
   root helper (see core).
-- OAuth clients: one per service; Cloud's user_oidc uses its own client.
+- OAuth clients: one per service; Cloud's user_oidc uses its own client. PlainShow OS
+  (the phone) is the public client `os` (`plainshow:client os "PlainShow OS"
+  se.plainshow.os:/oauth --public`): no secret, PKCE, every active account may use it.
 - `resources/views/errors`: error pages (kit's pages).
 - Deployed by **core's** `ops/deploy.sh login <source> <tag>` (via Updates).
 

@@ -72,7 +72,9 @@ class PlatformAccess
             return false;
         }
 
-        if ($extensionId === null || $extensionId === '' || $extensionId === 'core') {
+        // core, and the phone: PlainShow OS signs in once for all its apps; each
+        // service still checks the person's access and the token's scopes itself.
+        if ($extensionId === null || $extensionId === '' || $extensionId === 'core' || $extensionId === 'os') {
             return true;
         }
 

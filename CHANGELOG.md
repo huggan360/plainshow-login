@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.10.0
+
+- PlainShow OS can sign in: native app clients without a secret (PKCE only, `plainshow:client --public`) with a reverse-domain app redirect such as `se.plainshow.os:/oauth`, open to every active account. The discovery document lists `none` as a token endpoint method.
+
 ## v1.9.1
 
 - The floating glass on phones bends what is behind it, and the service switcher is clear glass (kit 1.16.1).
